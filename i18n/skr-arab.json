@@ -1,9 +1,47 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"apihelp-spamregex-summary": "SpamRegex وچ اندراج رلاؤ یا پہلے بند اندراج اوندے وچوں ہٹاؤ۔",
+	"apihelp-spamregex-param-do": "کیا کرݨا ہے؟ <kbd>add</kbd> یا <kbd>delete</kbd>۔",
+	"apihelp-spamregex-param-modes": "بندش موڈ، یعنی کیا جیڑھا فقرہ اساں بند کرݨا چاہندے وے اوہ صفحہ مواد (متن)، سودھ خلاصیاں، یا ݙوہیں وچ بند تھیوے؟",
+	"apihelp-spamregex-param-phrase": "سپیم فقرہ جیڑھا بند کرݨا ہے یا SpamRegex توں ہٹاوݨا ہے۔",
+	"apihelp-spamregex-param-reason": "SpamRegex وچ اندراج رلاوݨ دی وجہ۔ اندراج رلاوݨ ویلے لازمی، مٹاوݨ ویلے کائنی ورتیندی۔",
+	"apihelp-spamregex-example-1": "فقرہ \"FooBar\" وجہ \"Cross-wiki spam\" نال SpamRegex وچ رلاؤ، اینکوں صفحہ متن تے سودھ خلاصیاں ݙوہیں وچ بند کرو۔",
+	"apihelp-spamregex-example-2": "SpamRegex توں فقرہ \"Test, just a test\" ہٹاؤ",
+	"spamregex": "اسپیم ریجیکس",
+	"spamregex-desc": "[[Special:SpamRegex|فلٹر]] باقاعدہ اظہاراں دی بنیاد تے ترمیم شدہ ورقےآں وچ ناپسندیدہ فقرے ٻاہر کڈھو",
+	"spamregex-error-unblocking": "\"$1\" روک ہٹاوݨ وچ غلطی۔ شاید ایجھا کوئی نمونہ کائنی۔",
+	"spamregex-summary": "متن ورقے دے خلاصے وچ لبھا ڳیا۔",
+	"spamregex-intro": "ایں فارم کوں ورقے دے متن وچ محفوظ تھیوݨ توں اظہاراں کوں مؤثر طور تے روکݨ کیتے ورتو۔\nجے متن وچ ݙتا ڳیا اظہار ہووے، تبدیلی محفوظ کائنی تھیسی تے ورقہ محفوظ کرݨ دی کوشش کرݨ آلے ورتݨ آلے کوں وضاحت ݙکھائی ویسی۔\nاحتیاط دی صلاح ہے، اظہار ٻہوں چھوٹے یا ٻہوں عام کائنی ہووݨے چاہیدے۔",
+	"spamregex-page-title": "اسپیم ریجیکس ناپسندیدہ اظہار روک",
+	"spamregex-currently-blocked": "'''ہݨ روکے ڳئے فقرے:'''",
+	"spamregex-move": "جیڑھی وجہ تساں لکھی اوندے وچ روکیا ڳیا فقرہ ہا۔",
+	"spamregex-no-currently-blocked": "'''کوئی روکے ڳئے فقرے کائنی۔'''",
+	"spamregex-log": "* <code>$1</code> $2 ([{{SERVER}}$3&text=$4 ہٹاؤ]) $5 $6 تے $7 تے شامل کیتا (وجہ: $8)",
+	"spamregex-page-title-1": "باقاعدہ اظہاراں نال فقرہ روکو",
+	"spamregex-unblock-form-text": "روک ہٹاوݨ آلا فقرہ:",
+	"spamregex-unblock-success": "روک ہٹاوݨ کامیاب",
+	"spamregex-unblock-message": "فقرہ '''$1''' ترمیم توں روک ہٹا ݙتی ڳئی ہے۔",
+	"spamregex-page-title-2": "باقاعدہ اظہاراں نال محفوظ تھیوݨ توں فقرے روکو",
+	"spamregex-block-success": "روک کامیاب",
+	"spamregex-block-message": "فقرہ '''$1''' روک ݙتا ڳیا ہے۔",
+	"spamregex-warning-1": "روکݨ کیتے فقرہ ݙیو۔",
+	"spamregex-error-1": "درست باقاعدہ اظہار کائنی۔",
+	"spamregex-warning-2": "مہربانی کر کے گھٹ توں گھٹ ہک روک موڈ چݨو۔",
+	"spamregex-already-blocked": "\"$1\" پہلے ای روکیا ڳیا ہے",
+	"spamregex-phrase-block": "روکݨ آلا فقرہ:",
 	"spamregex-reason": "سبب:",
-	"spamregex-summary-log": "(حلاصہ)"
+	"spamregex-error-no-reason": "تہاکوں فقرہ روکݨ دی وجہ ڈیوݨی ہوسی!",
+	"spamregex-phrase-block-text": "ورقہ متن وچ فقرہ روکو",
+	"spamregex-phrase-block-summary": "خلاصے وچ فقرہ روکو",
+	"spamregex-block-submit": "اے&nbsp;فقرہ&nbsp;روکو",
+	"spamregex-text": "(متن)",
+	"spamregex-text-and-summary-log": "(متن، خلاصہ)",
+	"spamregex-summary-log": "(حلاصہ)",
+	"action-spamregex": "سپیم فقرے بند کرو",
+	"right-spamregex": "[[Special:SpamRegex]] نال اسپام جملے روکو"
 }
